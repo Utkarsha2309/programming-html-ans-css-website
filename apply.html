@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>KYC Apply Form</title>
+<style>
+body{
+font-family:Arial;
+margin:20px;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#e21b23;
+color:white;
+padding:12px;
+border:none;
+border-radius:6px;
+font-size:16px;
+width:100%;
+}
+
+h2{
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<h2>CENTRAL KYC REGISTER (KYC) APPLICATION FORM</h2>
+
+<label>Account Type</label><br>
+<input type="radio" name="account"> Saving Account
+<input type="radio" name="account"> Saving with Cheque book & ATM
+<input type="radio" name="account"> Current Account
+<br><br>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter Full Name">
+
+<label>Gender</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+<br><br>
+
+<label>Father Name</label>
+<input type="text" placeholder="Enter Father Name">
+
+<label>Mother Name</label>
+<input type="text" placeholder="Enter Mother Name">
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Email Id</label>
+<input type="email" placeholder="Enter Email">
+
+<label>PAN Number</label>
+<input type="text" placeholder="Enter PAN Number">
+
+<label>Aadhar Number</label>
+<input type="text" placeholder="Enter Aadhar Number">
+
+<h3>Proof Of Address</h3>
+
+<label>Address Line 1</label>
+<input type="text">
+
+<label>Address Line 2</label>
+<input type="text">
+
+<label>Address Line 3</label>
+<input type="text">
+
+<label>State</label>
+<select>
+<option>Maharashtra</option>
+</select>
+
+<label>District</label>
+<select>
+<option>Nashik</option>
+</select>
+
+<label>City</label>
+<input type="text">
+
+<br><br>
+
+<button type="submit">Submit Application</button>
+
+</body>
+</html>

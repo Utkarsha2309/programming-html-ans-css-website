@@ -1,0 +1,615 @@
+<!-- Save as index.html. Put your logo file named "logo.png" in same folder -->
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sahakar Maharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd.</title>
+  <link rel="icon" href="logo.png" />
+  <style>
+    /* Simple, professional bank-like styling inspired by sbtabank.in */
+    :root{
+      --primary:#004a8f; /* deep blue */
+      --accent:#0073c6;
+      --muted:#565a60;
+      --bg:#f3f6fb;
+      --card:#ffffff;
+      --maxw:1140px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family: "Noto Sans", Arial, sans-serif;background:var(--bg);color:#0b1220}
+    .container{max-width:var(--maxw);margin:18px auto;padding:16px}
+    /* Top contact bar */
+    .topbar{background:var(--primary);color:#fff;padding:8px 14px;border-radius:8px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+    .topbar .left{font-weight:600}
+    .topbar .right{font-size:0.95rem}
+    /* Header */
+    header{display:flex;align-items:center;gap:14px;margin-top:14px}
+    .logo{width:84px;height:84px;border-radius:8px;overflow:hidden;background:#fff;padding:8px;box-shadow:0 4px 10px rgba(8,51,92,0.06)}
+    .logo img{width:100%;height:100%;object-fit:contain}
+    .title{flex:1}
+    h1{margin:0;font-size:1.25rem;color:var(--primary)}
+    p.sub{margin:4px 0 0;color:var(--muted)}
+    /* Nav */
+    nav{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+    .navlink{background:transparent;border:1px solid rgba(0,0,0,0.06);padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--primary);font-weight:600}
+    .primary-btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none}
+    .lang{margin-left:auto;display:flex;gap:6px}
+    .lang button{padding:6px 8px;border-radius:6px;border:1px solid var(--primary);background:#fff;color:var(--primary);cursor:pointer}
+    /* Banner */
+    .banner{display:grid;grid-template-columns:1fr 360px;gap:16px;margin-top:16px}
+    .hero-card{background:linear-gradient(180deg,#fff,#f8fcff);padding:18px;border-radius:10px;box-shadow:0 8px 26px rgba(3,37,76,0.04)}
+    .banner .cta{display:flex;flex-direction:column;gap:10px;justify-content:center}
+    .big-rate{font-size:2.2rem;color:var(--primary);font-weight:800}
+    .small-note{color:var(--muted)}
+    /* grid sections */
+    .sections{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:16px}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .service{background:var(--card);padding:14px;border-radius:10px;border:1px solid #eef4fb}
+    .notice{background:var(--card);padding:12px;border-radius:10px;border-left:4px solid var(--accent)}
+    .card{background:var(--card);padding:14px;border-radius:10px}
+    table{width:100%;border-collapse:collapse}
+    table td{padding:8px;border-bottom:1px solid #f0f4fb}
+    .muted{color:var(--muted);font-size:0.95rem}
+    form input, form textarea, form select{width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #ddebf7}
+    .btn{background:var(--accent);color:#fff;padding:10px 12px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:0.95rem;padding:14px}
+    @media (max-width:980px){
+      .banner{grid-template-columns:1fr}
+      .sections{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:1fr 1fr}
+      .lang{order:3;margin-top:8px}
+    }
+    @media (max-width:520px){
+      .services-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<meta charset="UTF-8">
+  <title>Mobile Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+     <!-- HEADER IMAGE -->
+<div class="header-image"><img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-06 at 9.59.43 AM.jpeg"alt="Amrutvahini logo"></div>
+<style>
+  header-image {
+
+    width: 100%;
+    height: 240px;
+    background: url("header.jpg") no-repeat center center;
+    background-size: contain;
+    background-color: #ffffff;
+  }
+/* Container for image and marquee */
+.image-container {
+  text-align: center;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+/* Header image style */
+.header-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Marquee container */
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+/* Marquee content animation */
+.marquee-content {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 25s linear infinite;
+  font-size: 16px;
+  color: red;
+  font-weight:bold;
+}
+/* Keyframes for marquee */
+@keyframes marquee {
+  0%   { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+.topbar {
+  background: #d8343a;
+  padding: 15px;
+  color: white;
+}
+
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Side Menu */
+.side-menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #d8343a;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+  z-index: 999;
+}
+
+.side-menu a {
+  padding: 14px 25px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+  font-weight: 500;
+}
+
+.side-menu a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+}
+/* Side Menu */
+.side-menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #d8343a;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+  z-index: 999;
+}
+
+.side-menu a {
+  padding: 14px 25px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+  font-weight: 500;
+}
+
+.side-menu a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+}
+side-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  background-color: #d8343a;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  padding-top: 60px;
+  z-index: 99999;
+  pointer-events: auto;
+}
+
+/* Open State */
+.side-menu.active {
+  transform: translateX(0);
+}
+
+/* Menu Links */
+.side-menu a {
+  display: block;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.side-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+  z-index: 100000;
+}
+.carousel-item active{
+  width:100%;
+  height:500px;
+  object-fit:cover;
+}
+.banner-slider {
+  width: 100%;
+  height: 110px;        
+  position: relative;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+.banner-slide {
+  width: 100%;
+  height: 110px;
+  object-fit: contain; 
+  background-color: #fff;    
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.banner-slide.active {
+  opacity: 1;
+}
+.slide{
+  position:relative;
+  display:inline-block;
+  padding:5px;
+}
+.slide img{
+  width:100%;
+}
+.corner-ribbon{
+  position:absolute;
+  top:15px;
+  right:35px;
+  background:red;
+  color:white;
+  padding:8px 18px;
+  font-weight:bold;
+  border-radius: 5px;;
+  transform:rotate(45deg);
+ box-shadow:0 0 5px rgba(0,0,0,0,3)
+}
+.dic-logo{
+  text-align:center;
+  margin-top:20px;
+}
+.dic-logo img{
+  width:220px;
+}
+.dic-text{
+  color:red;
+  font-size:25px;
+  font-weight: bold;
+  margin: top 10px;
+}
+.dic-QR{
+  text-align:center;
+  margin-top:20px;
+}
+.dic-QR img{
+  width:220px;
+  border-style: groove;
+}
+.dic-QR-text{
+  text-align: center;
+  color:BLACK;
+  font-size:20px;
+  font-weight:bold;
+  margin: top 10px;
+}
+.dic-mobile{
+  text-align:center;
+  margin-top:20px;
+}
+.dic-mobile img{
+  width:220px;
+  
+}
+.dic-mobile-text{
+  text-align: center;
+  color:BLACK;
+  font-size:20px;
+  font-weight:bold;
+  margin: top 10px;
+}
+.about banking{
+ font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .about-section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .about-section h2 {
+            text-align: center;
+            color: #b30000;
+            margin-bottom: 15px;
+        }
+        .about-section p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .about-section ul {
+            margin-top: 15px;
+        }
+        .about-section ul li {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+         .accounts {
+    padding: 40px;
+    background-color: #f5f7fa;
+  }
+
+  .accounts h2 {
+    color: #b30000;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .accounts p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+  }
+  .dic-account{
+  text-align:center;
+  margin-top:20px;
+}
+.dic-account img{
+  width:300px;
+  
+}
+.dic-account-text{
+  text-align: center;
+  color:BLACK;
+  font-size:20px;
+  font-weight:bold;
+  margin: top 10px;
+}
+  .saving-account {
+    padding: 20px 40px;
+    background-color: #ffffff;
+  }
+
+  .saving-account h3 {
+    color: #b30000;
+    font-size: 20px;
+    margin-bottom: 22px;
+  }
+
+  .saving-account p {
+    font-size: 20px;
+    color: #444;
+  }
+.dic-savingaccount{
+  text-align:center;
+  margin-top:20px;
+}
+.dic-savingaccount img{
+  width:220px;
+  display:block;
+  margin:auto;
+  
+}
+.dic-savingaccount-text{
+  text-align: center;
+  color:BLACK;
+  font-size:20px;
+  font-weight:bold;
+  margin: top 10px;
+}
+</style>
+</head>
+<body>
+<div class="image-container">
+ 
+  <div class="marquee-container">
+    <div class="marquee-content">
+  //सर्व शाखांमध्ये लॉकर सुविधा उपलब्ध 
+  //शुद्ध सोन्यावर ७५% पर्यन्त कर्ज सुविधा उपलब्ध   
+    //अत्यंत आकर्षक कर्ज योजना 
+    //शेती विकास कर्ज 
+    //औद्योगिक कर्ज 
+    //व्यापार, व्यवसायसाठी नजरगहाण कर्ज  
+    //कॉन्ट्रॅक्ट लोन
+    //वैयक्तिक कर्ज 
+    //कन्झुमर लोन 
+     //शैक्षणिक कर्ज    
+      //वाहन खरेदी कर्ज   
+      //घर बांधणी कर्ज
+    </div>
+  </div>
+</div>
+<div class="topbar">
+    <span class="menu-icon" onclick="openMenu()">☰</span>
+</div>
+
+<!-- Side Menu -->
+<div id="sidemenu" class="side-menu">
+    <span class="close-btn" onclick="closeMenu()">✖</span>
+  <a href="#">🏠 Home</a>
+  <a href="#">Services ▾</a>
+  <a href="#">Loan ▾</a>
+  <a href="#">Deposite Scheme ▾</a>
+  <a href="#">Interest Rate ▾</a>
+  <a href="#">Vision/Mission ▾</a>
+  <a href="#">About ▾</a>
+  <a href="#">Board of Director</a>
+  <a href="#">Tender</a>
+  <a href="#">Download</a>
+  <a href="#">Gallery</a>
+  <a href="#">Financial Strength</a>
+  <a href="#">Event</a>
+  <a href="#">Branches</a>
+  <a href="#">Publish</a>
+</div>
+<ul class="navbar-nav">
+  <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+  </li>
+
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Loan</a>
+  </li>
+
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Deposite Scheme</a>
+  </li>
+
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Interest Rate</a>
+  </li>
+
+  <li class="nav-item"><a class="nav-link" href="#">Vision/Mission</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Board of Director</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Tender</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Download</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Financial Strength</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Event</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Branches</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">Publish</a></li>
+</ul>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  <span class="navbar-toggler-icon"></span>
+</button>
+</style>
+<div class="banner-slider">
+  <div class="carousal-item active">
+   <img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-06 at 8.57.48 PM (1).jpeg" class="banner-slide active">
+  <img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-06 at 8.57.48 PM.jpeg" class="banner-slide">
+  <img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-06 at 8.57.40 PM.jpeg" class="banner-slide">
+  <div class="corner-ribbon"> Best Offers</div>
+  </div>
+  </div>
+</div>
+<div class="dic-logo">
+<img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-06 at 9.50.54 AM.jpeg"alt="DICGS LOGO">
+<p class="dic-text">
+  Deposite Insurance And Credit Guarantee Corporation
+</div>
+<P class="dic-QR-text">
+  SahakarMaharshi Bhausaheb Thorat Amurtvahini Sahakari Bank Ltd.,Ghulewadi is registered with DICGS
+</P>
+<div class="dic-QR">
+<img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-06 at 9.50.55 AM.jpeg"alt="QR">
+</div>
+<div class="dic-mobile">
+<img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-07 at 11.12.26 PM.jpeg"alt="mobile">
+</div>
+<body><div class="about-section">
+    <h2>ABOUT MOBILE BANKING</h2>
+    <p>
+        Mobile banking refers to the use of a mobile device such as a smartphone or tablet to access and manage banking services anytime and anywhere.
+        It provides customers with a convenient, fast, and secure way to perform banking transactions.
+    </p><ul>
+    <li>Funds Transfer</li>
+    <li>Checking account balance and account statement</li>
+    <li>RTGS / NEFT / IMPS services</li>
+    <li>Cheque book request</li>
+    <li>Loan account details, loan schedule, and loan interest certificate</li>
+    <li>Positive Pay services and stop cheque services</li>
+    <li>FD account details, FD advice, and FD interest certificate</li>
+    <li>Mobile Money Identifier (MMID)</li>
+    <li>Setting E-Services transaction limits</li>
+</ul>
+
+</div>
+<div style="text-align:center; margin-top:20px;">
+
+<a href="https://play.google.com/store" target="_blank">
+
+<button style="
+background-color:red;
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;">
+
+Download Amrut Mobi App
+
+</button>
+
+</a>
+
+</div>
+<section class="accounts">
+  <h2>Accounts</h2>
+  <p>
+    SBT Bank offers different types of accounts to help you achieve your financial goals
+    and secure your future. Choose from our wide range of deposit products, specially
+    designed to meet your unique financial needs.
+  </p>
+</section>
+<div class="dic-account">
+<img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-15 at 10.12.39 AM.jpeg"alt="account">
+</div>
+<a href="https://github.com/Utkarsha2309/programming-html-ans-css-website.git/apply.html" target="_blank">
+<button style="background:#e21b23; color:white; padding:12px 25px; border:none; border-radius:6px;">
+  Apply Now
+</button>
+</a>
+<section class="saving-account">
+  <h3>Saving Accounts</h3>
+  <p>
+    A Savings Account can be opened by an Individual, Jointly, or by HUF.
+  </p>
+</section>
+<div class="dic-savingaccount">
+<img src="c:\Users\Admin\Downloads\WhatsApp Image 2025-12-15 at 10.29.29 AM.jpeg"alt="savingaccount">
+</div>
+    </header>
+    <script>
+  window.onload = function () {
+    var msg = new SpeechSynthesisUtterance("Welcome to SBTA Bank");
+    msg.lang = "en-IN";   // English Indian voice
+    msg.rate = 1;        // Speed
+    msg.pitch = 1;       // Voice pitch
+    window.speechSynthesis.speak(msg);
+  };
+</script>
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html>

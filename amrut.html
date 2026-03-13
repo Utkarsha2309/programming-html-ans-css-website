@@ -1,0 +1,347 @@
+<!-- Save as index.html. Put your logo file named "logo.png" in same folder -->
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sahakar Maharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd.</title>
+  <link rel="icon" href="logo.png" />
+  <style>
+    :root{
+      --primary:#004a40;
+      --accent:#00796b;
+      --muted:#616161;
+      --bg:#f5f7fa;
+      --card:#ffffff;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family: "Noto Sans", Arial, sans-serif;background:var(--bg);color:#111;line-height:1.45}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:18px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:72px;height:72px;border-radius:10px;overflow:hidden;flex:0 0 72px}
+    .logo img{width:100%;height:100%;object-fit:contain}
+    h1{margin:0;font-size:1.4rem;color:var(--primary)}
+    .sub{color:var(--muted);font-size:0.95rem}
+    nav{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+    .nav-btn{background:var(--primary);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+    .lang-toggle{margin-left:auto;display:flex;gap:8px}
+    .lang-toggle button{background:transparent;border:1px solid var(--primary);color:var(--primary);padding:6px 10px;border-radius:8px;cursor:pointer}
+    .hero{margin-top:18px;display:grid;grid-template-columns:1fr 320px;gap:16px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .rates{display:flex;flex-direction:column;gap:10px}
+    .rate-item{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:8px;border:1px solid #eef6f3}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .feature{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfffc);border:1px solid #eef7f4}
+    form input, form textarea, form select{width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6eef2}
+    .btn{background:var(--accent);color:#fff;padding:10px 12px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:0.9rem}
+    .small{font-size:0.9rem;color:var(--muted)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+      .lang-toggle{margin-left:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><img src="logo.png" alt="Amrutvahini Logo"></div>
+      <div>
+        <h1 id="bank-name">Sahakar Maharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd.</h1>
+        <div class="sub" id="bank-sub">Head Office: Ghulewadi</div>
+      </div>
+
+      <div class="lang-toggle" role="navigation" aria-label="language">
+        <button id="mrBtn">मराठी</button>
+        <button id="enBtn">English</button>
+      </div>
+    </header>
+
+    <nav style="display:flex;align-items:center;margin-top:12px;gap:10px">
+      <a class="nav-btn" href="#home" data-i18n="home">Home</a>
+      <a class="nav-btn" href="#about" data-i18n="about">About</a>
+      <a class="nav-btn" href="#services" data-i18n="services">Services</a>
+      <a class="nav-btn" href="#rates" data-i18n="rates">Interest Rates</a>
+      <a class="nav-btn" href="#gold" data-i18n="gold">Gold Loan</a>
+      <a class="nav-btn" href="#apply" data-i18n="apply">Loan Apply</a>
+      <a class="nav-btn" href="#contact" data-i18n="contact">Contact</a>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero" style="margin-top:16px">
+      <div>
+        <div class="card">
+          <h2 data-i18n="welcome">Welcome to Amrutvahini Bank</h2>
+          <p class="small" data-i18n="welcome_sub">आपली विश्वासार्ह सहकारी बँक — सुरक्षित, पारदर्शक आणि ग्राहक-केंद्रित सेवा.</p>
+
+          <div class="grid-3">
+            <div class="feature">
+              <h3 data-i18n="saving">Saving Account</h3>
+              <p class="small" data-i18n="saving_desc">High interest & easy netbanking (Demo)</p>
+            </div>
+            <div class="feature">
+              <h3 data-i18n="goldloan">Gold Loan</h3>
+              <p class="small" data-i18n="gold_desc">Attractive rates — Monthly interest as low as 0.75%*</p>
+            </div>
+            <div class="feature">
+              <h3 data-i18n="fd">Fixed Deposit (FD)</h3>
+              <p class="small" data-i18n="fd_desc">Safe & competitive FD rates</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3 data-i18n="about_title">About the Bank</h3>
+          <p class="small" id="about-text">
+            Sahakar Maharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd. — Ghulewadi मध्ये मुख्यालय असलेली सहकारी बँक. आम्ही
+            बचतखाते, चालू खाती, कर्ज सेवा, घनाढव सेवा व इतर अनेक सुविधा पुरवतो.
+          </p>
+        </div>
+
+        <div class="card" id="services" style="margin-top:12px">
+          <h3 data-i18n="our_services">Our Services / सेवा</h3>
+          <ul class="small">
+            <li data-i18n="svc1">Saving Account / बचत खाते</li>
+            <li data-i18n="svc2">Current Account / चालू खाता</li>
+            <li data-i18n="svc3">Gold Loan / सोन्याचे कर्ज</li>
+            <li data-i18n="svc4">Personal Loan / वैयक्तिक कर्ज</li>
+            <li data-i18n="svc5">Fixed Deposit / ठेवी</li>
+            <li data-i18n="svc6">ATM / UPI</li>
+            <li data-i18n="svc7">Net Banking (Demo)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside>
+        <div class="card rates">
+          <div>
+            <h3 data-i18n="interest_heading">Current Interest</h3>
+            <p class="small" data-i18n="interest_sub">As advertised</p>
+          </div>
+
+          <div class="rate-item">
+            <div>
+              <strong>8.40%</strong>
+              <div class="small" data-i18n="annual">Annual Deposit Rate</div>
+            </div>
+            <div class="small" data-i18n="best">Attractive</div>
+          </div>
+
+          <div class="rate-item">
+            <div>
+              <strong>0.75% / month</strong>
+              <div class="small" data-i18n="goldrate">Gold Loan (Monthly interest)</div>
+            </div>
+            <div class="small" data-i18n="applynow"><button class="btn" onclick="scrollToSection('gold')">Apply</button></div>
+          </div>
+
+          <div style="margin-top:10px" class="small">
+            <strong data-i18n="note">Note:</strong> Rates shown are demo/advertised. Please confirm at branch for exact details.
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4 data-i18n="branches">Branches</h4>
+          <p class="small">Ghulewadi (Head Office)</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4 data-i18n="contact_short">Contact</h4>
+          <p class="small">Phone: <strong>+91 XXXXXXXXXX</strong></p>
+          <p class="small">Email: <strong>info@amrutvahini-bank.in</strong></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Interest Rates -->
+    <section id="rates" style="margin-top:16px">
+      <div class="card">
+        <h3 data-i18n="rates_h">Interest Rate Details</h3>
+        <p class="small" data-i18n="rates_info">(Demo rates extracted from provided banner — verify before publishing.)</p>
+
+        <div style="margin-top:10px" class="two-col">
+          <div>
+            <h4 data-i18n="deposit_rates">Deposit Rates</h4>
+            <table style="width:100%;border-collapse:collapse">
+              <tr><td class="small">365 days</td><td style="text-align:right"><strong>&lt;4.00%*</strong></td></tr>
+              <tr><td class="small">400 days</td><td style="text-align:right"><strong>6.90%*</strong></td></tr>
+              <tr><td class="small">Special Promotional</td><td style="text-align:right"><strong>8.40% p.a.*</strong></td></tr>
+            </table>
+            <p class="small"><em>* Please confirm exact slabs at branch.</em></p>
+          </div>
+
+          <div>
+            <h4 data-i18n="gold_details">Gold Loan</h4>
+            <p class="small">Monthly interest starting from <strong>0.75%</strong>. Quick disbursal on verified gold jewellery.</p>
+            <p class="small"><strong>Eligibility:</strong> KYC, Gold jewellery appraisal, Minimum paperwork.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold Loan Page -->
+    <section id="gold" style="margin-top:16px">
+      <div class="card">
+        <h3 data-i18n="gold_head">Gold Loan / सोन्याचे कर्ज</h3>
+        <div class="two-col">
+          <div>
+            <p class="small">We provide instant gold loans with minimal paperwork. Monthly interest rates as advertised.</p>
+            <ul class="small">
+              <li>Quick appraisal and disbursal</li>
+              <li>No prepayment penalty (demo)</li>
+              <li>Safe custody and transparent policies</li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-i18n="apply_now">Apply for Gold Loan</h4>
+            <form id="goldForm" action="https://formspree.io/f/your-form-id" method="POST">
+              <label class="small">Full Name</label>
+              <input name="name" required>
+              <label class="small">Mobile</label>
+              <input name="mobile" required>
+              <label class="small">Approx Gold Weight / Value</label>
+              <input name="gold_value" required>
+              <button class="btn" type="submit">Submit Application</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loan Apply -->
+    <section id="apply" style="margin-top:16px">
+      <div class="card">
+        <h3 data-i18n="loan_apply">Loan Apply / कर्ज अर्ज</h3>
+        <form id="loanForm" action="https://formspree.io/f/your-form-id" method="POST">
+          <div class="two-col">
+            <div>
+              <label class="small">Full Name</label><input name="name" required>
+              <label class="small">Email</label><input name="email" type="email" required>
+              <label class="small">Mobile</label><input name="mobile" required>
+            </div>
+            <div>
+              <label class="small">Loan Type</label>
+              <select name="loan_type">
+                <option>Gold Loan</option>
+                <option>Personal Loan</option>
+                <option>Home Loan</option>
+              </select>
+              <label class="small">Loan Amount (₹)</label><input name="amount" required>
+            </div>
+          </div>
+          <div style="margin-top:10px">
+            <label class="small">Message / Details</label>
+            <textarea name="message" rows="3"></textarea>
+            <button class="btn" type="submit" style="margin-top:8px">Apply Now</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Demo Login -->
+    <section id="login" style="margin-top:16px">
+      <div class="card">
+        <h3 data-i18n="login_title">Customer Login (Demo)</h3>
+        <p class="small">This is a demo UI only. Do not enter real credentials.</p>
+        <form onsubmit="alert('Demo login — integrate real auth with backend'); return false;">
+          <label class="small">Customer ID</label><input required>
+          <label class="small">Password</label><input type="password" required>
+          <button class="btn" type="submit" style="margin-top:8px">Login</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="margin-top:16px">
+      <div class="card">
+        <h3 data-i18n="contact_title">Contact Us / संपर्क करा</h3>
+        <div class="two-col">
+          <div>
+            <p class="small"><strong>Head Office:</strong> Ghulewadi</p>
+            <p class="small"><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+            <p class="small"><strong>Email:</strong> info@amrutvahini-bank.in</p>
+          </div>
+          <div>
+            <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+              <label class="small">Name</label><input name="name" required>
+              <label class="small">Email</label><input name="email" type="email" required>
+              <label class="small">Message</label><textarea name="message" rows="3" required></textarea>
+              <button class="btn" type="submit" style="margin-top:8px">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="yr"></span> Sahakar Maharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd. • Head Office: Ghulewadi • All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // Set year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Simple language toggle (Marathi / English) - demo translations inline
+    const translations = {
+      en: {
+        home: "Home", about: "About", services: "Services", rates: "Interest Rates",
+        gold: "Gold Loan", apply: "Loan Apply", contact: "Contact",
+        welcome: "Welcome to Amrutvahini Bank", welcome_sub: "Your trusted cooperative bank — secure & customer-first.",
+        saving: "Saving Account", saving_desc: "High interest & easy netbanking (Demo)",
+        goldloan: "Gold Loan", gold_desc: "Attractive rates — Monthly interest as low as 0.75%",
+        fd: "Fixed Deposit (FD)", fd_desc: "Safe & competitive FD rates",
+        about_title: "About the Bank", our_services: "Our Services / सेवा",
+        svc1: "Saving Account", svc2: "Current Account", svc3: "Gold Loan",
+        svc4: "Personal Loan", svc5: "Fixed Deposit", svc6: "ATM / UPI", svc7: "Net Banking (Demo)",
+        interest_heading: "Current Interest", interest_sub: "As advertised", annual: "Annual Deposit Rate",
+        best: "Attractive", goldrate: "Gold Loan (Monthly interest)", applynow: "Apply",
+        note: "Note:", branches: "Branches", contact_short: "Contact",
+        rates_h: "Interest Rate Details", rates_info: "(Demo rates extracted from provided banner — verify before publishing.)",
+        deposit_rates: "Deposit Rates", gold_details: "Gold Loan", apply_now: "Apply for Gold Loan",
+        loan_apply: "Loan Apply", login_title: "Customer Login (Demo)", contact_title: "Contact Us / संपर्क करा"
+      },
+      mr: {
+        home: "मुख्यपान", about: "बँकेबद्दल", services: "सेवा", rates: "व्याजदर",
+        gold: "सोन्याचे कर्ज", apply: "कर्ज अर्ज", contact: "संपर्क",
+        welcome: "Amrutvahini बँकेत आपले स्वागत आहे", welcome_sub: "आपली विश्वासार्ह सहकारी बँक — सुरक्षित आणि ग्राहक-केंद्रित.",
+        saving: "बचत खाते", saving_desc: "उच्च व्याज व नेटबँकिंग (Demo)",
+        goldloan: "सोन्याचे कर्ज", gold_desc: "आकर्षक दर — महिना 0.75% पासून",
+        fd: "ठेवी (FD)", fd_desc: "सुरक्षित आणि स्पर्धात्मक दर",
+        about_title: "बँकेबद्दल", our_services: "आमच्या सेवा",
+        svc1: "बचत खाते", svc2: "चालू खाता", svc3: "सोन्याचे कर्ज",
+        svc4: "वैयक्तिक कर्ज", svc5: "ठेव", svc6: "ATM / UPI", svc7: "नेट बँकिंग (Demo)",
+        interest_heading: "सध्याचे व्याजदर", interest_sub: "जाहीर केलेले दर",
+        annual: "वार्षिक ठेवी दर", best: "आकर्षक", goldrate: "सोन्याचे कर्ज (महिन्याचे व्याज)",
+        applynow: "आवेदन करा", note: "टीप:", branches: "शाखा", contact_short: "संपर्क",
+        rates_h: "व्याजदर माहिती", rates_info: "(डेमो दर — प्रकाशनापूर्वी पुष्टी करा.)",
+        deposit_rates: "ठेवी दर", gold_details: "सोन्याचे कर्ज", apply_now: "सोन्याचे कर्जासाठी अर्ज करा",
+        loan_apply: "कर्ज अर्ज", login_title: "ग्राहक लॉगिन (Demo)", contact_title: "संपर्क करा"
+      }
+    };
+
+    // function to toggle language
+    function applyLang(lang){
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        if(translations[lang] && translations[lang][key]) el.textContent = translations[lang][key];
+      });
+    }
+
+    document.getElementById('mrBtn').addEventListener('click', ()=>applyLang('mr'));
+    document.getElementById('enBtn').addEventListener('click', ()=>applyLang('en'));
+    // default Marathi
+    applyLang('mr');
+
+    function scrollToSection(id){
+      const el = document.getElementById(id);
+      if(el) el.scrollIntoView({behavior:'smooth'});
+    }
+  </script>
+</body>
+</html>
